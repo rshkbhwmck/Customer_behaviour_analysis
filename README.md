@@ -70,7 +70,7 @@ The Power BI dashboard provides a visual overview of customer shopping behavior,
 
 2. Navigate to the project folder:
    ```bash
-   cd Customer-Shopping-Behavior-Analysis
+   cd Customer_behaviour_analysis
    ```
 
 3. Install the required Python libraries:
